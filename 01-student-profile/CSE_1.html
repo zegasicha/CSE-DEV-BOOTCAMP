@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student profile of Leulseged Atlaw, CSE student at ASTU, frontend developer learning backend.">
+  <title>Leulseged Atlaw | Student Profile</title>
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header id="home">
+    <p>
+      <a href="#home">
+        <img src="logo.png" alt="Leulseged Atlaw logo" width="60" height="60">
+      </a>
+      <strong>Leulseged Atlaw</strong>
+    </p>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://github.com/ZEgasicha" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/luelseged-kinfe-834ba1348" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://youtube.com/shorts/XrPfGTwLGy4?feature=share" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://t.me/ZeGirum2" target="_blank" rel="noopener">Telegram</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Student Information -->
+    <article id="bio">
+      <h1>Leulseged Atlaw</h1>
+      <p>
+        I am a Computer Science &amp; Engineering (CSE) student at
+        <strong>Adama Science and Technology University (ASTU)</strong>.
+        I work on the frontend stack, am learning backend development, and focus on
+        building real, large-scale projects.
+      </p>
+
+      <dl>
+        <dt>University</dt>
+        <dd>Adama Science and Technology University (ASTU)</dd>
+        <dt>Major</dt>
+        <dd>Computer Science &amp; Engineering</dd>
+        <dt>Focus</dt>
+        <dd>Frontend Development &amp; Learning Backend</dd>
+        <dt>GitHub</dt>
+        <dd><a href="https://github.com/ZEgasicha" target="_blank" rel="noopener">ZEgasicha</a></dd>
+      </dl>
+    </article>
+
+    <hr>
+
+    <!-- Courses -->
+    <section id="courses">
+      <h2>Courses</h2>
+      <ol>
+        <li>Web Development (HTTP/HTTPS &amp; Semantic HTML)</li>
+        <li>Software Engineering</li>
+        <li>Java Programming</li>
+        <li>Computer Graphics &amp; Numerical Methods</li>
+      </ol>
+    </section>
+
+    <hr>
+
+    <!-- Project Information Table -->
+    <section id="projects">
+      <h2>Project Information</h2>
+      <table>
+        <caption>Featured Projects</caption>
+        <thead>
+          <tr>
+            <th scope="col">Project</th>
+            <th scope="col">Tech Stack</th>
+            <th scope="col">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">University Learning &amp; Internship Portal</th>
+            <td>HTML, CSS, JavaScript, React, Flask, SQLite</td>
+            <td>Deployed</td>
+          </tr>
+          <tr>
+            <th scope="row">Student Profile Page</th>
+            <td>Semantic HTML5</td>
+            <td>Completed</td>
+          </tr>
+          <tr>
+            <th scope="row">Backend API Practice</th>
+            <td>Python, Flask, HTTP/HTTPS</td>
+            <td>In Progress</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <!-- Contact Form -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="/contact" method="post">
+        <fieldset>
+          <legend>Send a Message</legend>
+
+          <p>
+            <label for="sender-name">Full Name:</label><br>
+            <input id="sender-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="50">
+          </p>
+
+          <p>
+            <label for="sender-email">Email Address:</label><br>
+            <input id="sender-email" name="email" type="email" autocomplete="email" required>
+          </p>
+
+          <p>
+            <label for="topic">Topic:</label><br>
+            <select id="topic" name="topic">
+              <option value="project">Project Collaboration</option>
+              <option value="frontend">Frontend / Web Development</option>
+              <option value="general">General Inquiry</option>
+            </select>
+          </p>
+
+          <p>Preferred Reply:</p>
+          <p>
+            <input id="reply-email" name="reply_method" type="radio" value="email" checked>
+            <label for="reply-email">Email</label>
+
+            <input id="reply-telegram" name="reply_method" type="radio" value="telegram">
+            <label for="reply-telegram">Telegram</label>
+
+            <input id="reply-phone" name="reply_method" type="radio" value="phone">
+            <label for="reply-phone">Phone</label>
+          </p>
+
+          <p>
+            <label for="sender-message">Message:</label><br>
+            <textarea id="sender-message" name="message" rows="4" cols="40" required></textarea>
+          </p>
+
+          <p>
+            <button type="submit">Send Message</button>
+            <button type="reset">Clear</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <!-- Sidebar: Skills List -->
+  <aside aria-label="Skills">
+    <section>
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5 &amp; Semantic Markup</li>
+        <li>CSS3 &amp; Responsive Design</li>
+        <li>JavaScript &amp; React</li>
+        <li>Backend Learning (Python, Flask, SQLite)</li>
+        <li>Java, C++ &amp; Git/GitHub</li>
+      </ul>
+    </section>
+  </aside>
+
+  <hr>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      <a href="mailto:atlawluelseged@gmail.com">atlawluelseged@gmail.com</a> |
+      <a href="tel:+251902170405">0902170405</a> |
+      <a href="https://t.me/ZeGirum2" target="_blank" rel="noopener">Telegram (@ZeGirum2)</a>
+    </p>
+    <p><small>&copy; 2026 Leulseged Atlaw.</small></p>
+  </footer>
+
+</body>
+</html>
