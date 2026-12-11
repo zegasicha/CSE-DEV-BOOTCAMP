@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TaskFlow — Personal Task Manager built with semantic HTML5 for the CSEC ASTU Bootcamp.">
+  <title>TaskFlow | Personal Task Manager</title>
+  <!-- Stage 2: Link external CSS stylesheet here -->
+</head>
+<body>
+
+  <!-- A. HEADER & NAVIGATION -->
+  <header class="app-header" id="top">
+    <div class="brand">
+      <a href="#dashboard" class="brand-link">
+        <img
+          src="assets/images/logo.png"
+          alt="TaskFlow logo"
+          width="48"
+          height="48"
+          class="brand-logo">
+        <span class="brand-name"><strong>TaskFlow</strong></span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#my-tasks">My Tasks</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+
+    <section class="user-profile" aria-label="User profile">
+      <p class="user-name"><strong>Leulseged Atlaw</strong></p>
+      <p class="user-role"><small>CSE Student &middot; ASTU</small></p>
+    </section>
+  </header>
+
+  <hr>
+
+  <!-- MAIN APPLICATION CONTENT -->
+  <main class="app-main">
+
+    <!-- B. DASHBOARD OVERVIEW -->
+    <section class="dashboard-section" id="dashboard" aria-labelledby="dashboard-heading">
+      <h1 id="dashboard-heading">Personal Task Manager Dashboard</h1>
+      <p>Track your daily activities, priorities, and progress in one place.</p>
+
+      <div class="stats-grid">
+        <article class="stat-card" data-stat="total">
+          <h2>Total Tasks</h2>
+          <p class="stat-value" id="total-tasks-count"><strong>5</strong></p>
+        </article>
+
+        <article class="stat-card" data-stat="completed">
+          <h2>Completed Tasks</h2>
+          <p class="stat-value" id="completed-tasks-count"><strong>2</strong></p>
+        </article>
+
+        <article class="stat-card" data-stat="pending">
+          <h2>Pending Tasks</h2>
+          <p class="stat-value" id="pending-tasks-count"><strong>2</strong></p>
+        </article>
+
+        <article class="stat-card" data-stat="overdue">
+          <h2>Overdue Tasks</h2>
+          <p class="stat-value" id="overdue-tasks-count"><strong>1</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- MODULE 2 WILL GO HERE: Task Creation Form + Search & Filter -->
+
+    <!-- MODULE 3 WILL GO HERE: Task List Table + Categories -->
+
+  </main>
+
+  <!-- MODULE 3 WILL GO HERE: Footer (#about) -->
+
+  <!-- Stage 3: Link external JavaScript file here -->
+</body>
+</html>
