@@ -202,7 +202,172 @@
       </form>
     </section>
 
-    <!-- MODULE 3 WILL GO HERE: Task List Table + Categories -->
+  <hr>
+
+    <!-- D. TASK LIST -->
+    <section class="task-list-section" id="my-tasks" aria-labelledby="task-list-heading">
+      <h2 id="task-list-heading">My Tasks</h2>
+      <p>Manage your current tasks, mark completed items, or edit and delete entries.</p>
+
+      <table class="task-table" id="task-table">
+        <caption>Current Personal &amp; Academic Tasks</caption>
+        <thead>
+          <tr>
+            <th scope="col">Done</th>
+            <th scope="col">Task Title</th>
+            <th scope="col">Description</th>
+            <th scope="col">Due Date</th>
+            <th scope="col">Priority</th>
+            <th scope="col">Category</th>
+            <th scope="col">Status</th>
+            <th scope="col">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="task-table-body">
+          <!-- Task 1: Completed -->
+          <tr class="task-row" data-task-id="1" data-category="education" data-status="completed">
+            <td>
+              <input
+                type="checkbox"
+                id="task-check-1"
+                name="task_completed_1"
+                checked
+                aria-label="Mark 'Submit HTML Task Manager Structure' as completed">
+            </td>
+            <th scope="row">Submit HTML Task Manager Structure</th>
+            <td>Build the semantic HTML5 layout and push incremental commits to GitHub.</td>
+            <td><time datetime="2026-12-11">2026-12-11</time></td>
+            <td class="priority-high">High</td>
+            <td>Education</td>
+            <td class="status-completed">Completed</td>
+            <td class="task-actions">
+              <button type="button" class="edit-btn" data-task-id="1">Edit</button>
+              <button type="button" class="delete-btn" data-task-id="1">Delete</button>
+            </td>
+          </tr>
+
+          <!-- Task 2: Completed -->
+          <tr class="task-row" data-task-id="2" data-category="health" data-status="completed">
+            <td>
+              <input
+                type="checkbox"
+                id="task-check-2"
+                name="task_completed_2"
+                checked
+                aria-label="Mark 'Morning 5km Campus Run' as completed">
+            </td>
+            <th scope="row">Morning 5km Campus Run</th>
+            <td>Complete morning cardio workout and stretching routine around ASTU.</td>
+            <td><time datetime="2026-12-10">2026-12-10</time></td>
+            <td class="priority-medium">Medium</td>
+            <td>Health</td>
+            <td class="status-completed">Completed</td>
+            <td class="task-actions">
+              <button type="button" class="edit-btn" data-task-id="2">Edit</button>
+              <button type="button" class="delete-btn" data-task-id="2">Delete</button>
+            </td>
+          </tr>
+
+          <!-- Task 3: In Progress -->
+          <tr class="task-row" data-task-id="3" data-category="education" data-status="in-progress">
+            <td>
+              <input
+                type="checkbox"
+                id="task-check-3"
+                name="task_completed_3"
+                aria-label="Mark 'Prepare CSS Flexbox and Grid Notes' as completed">
+            </td>
+            <th scope="row">Prepare CSS Flexbox &amp; Grid Notes</th>
+            <td>Review layout patterns ahead of Stage 2 CSS styling for TaskFlow.</td>
+            <td><time datetime="2026-12-14">2026-12-14</time></td>
+            <td class="priority-high">High</td>
+            <td>Education</td>
+            <td class="status-in-progress">In Progress</td>
+            <td class="task-actions">
+              <button type="button" class="edit-btn" data-task-id="3">Edit</button>
+              <button type="button" class="delete-btn" data-task-id="3">Delete</button>
+            </td>
+          </tr>
+
+          <!-- Task 4: Pending -->
+          <tr class="task-row" data-task-id="4" data-category="work" data-status="pending">
+            <td>
+              <input
+                type="checkbox"
+                id="task-check-4"
+                name="task_completed_4"
+                aria-label="Mark 'Update GitHub Portfolio README' as completed">
+            </td>
+            <th scope="row">Update GitHub Portfolio README</th>
+            <td>Document recent full-stack and bootcamp projects on the ZEgasicha profile.</td>
+            <td><time datetime="2026-12-16">2026-12-16</time></td>
+            <td class="priority-medium">Medium</td>
+            <td>Work</td>
+            <td class="status-pending">Pending</td>
+            <td class="task-actions">
+              <button type="button" class="edit-btn" data-task-id="4">Edit</button>
+              <button type="button" class="delete-btn" data-task-id="4">Delete</button>
+            </td>
+          </tr>
+
+          <!-- Task 5: Overdue -->
+          <tr class="task-row" data-task-id="5" data-category="personal" data-status="pending">
+            <td>
+              <input
+                type="checkbox"
+                id="task-check-5"
+                name="task_completed_5"
+                aria-label="Mark 'Organize Study Desk and Backup Files' as completed">
+            </td>
+            <th scope="row">Organize Study Desk &amp; Backup Files</th>
+            <td>Sort lecture PDFs into project folders and back up coursework locally.</td>
+            <td><time datetime="2026-12-08">2026-12-08</time></td>
+            <td class="priority-low">Low</td>
+            <td>Personal</td>
+            <td class="status-pending">Pending</td>
+            <td class="task-actions">
+              <button type="button" class="edit-btn" data-task-id="5">Edit</button>
+              <button type="button" class="delete-btn" data-task-id="5">Delete</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <!-- E. TASK CATEGORIES -->
+    <section class="categories-section" id="categories" aria-labelledby="categories-heading">
+      <h2 id="categories-heading">Task Categories</h2>
+      <p>Tasks in TaskFlow are organized into five core categories:</p>
+
+      <div class="categories-list">
+        <article class="category-card" data-category="personal">
+          <h3>Personal</h3>
+          <p>Daily activities and personal responsibilities, such as errands, organizing files, and family commitments.</p>
+        </article>
+
+        <article class="category-card" data-category="education">
+          <h3>Education</h3>
+          <p>Assignments, studying, and academic activities like bootcamp tasks, labs, and exam preparation.</p>
+        </article>
+
+        <article class="category-card" data-category="work">
+          <h3>Work</h3>
+          <p>Professional tasks and work-related responsibilities, including internships, freelance projects, and portfolio updates.</p>
+        </article>
+
+        <article class="category-card" data-category="health">
+          <h3>Health</h3>
+          <p>Exercise, fitness, and health-related activities such as running, football sessions, and sleep routines.</p>
+        </article>
+
+        <article class="category-card" data-category="other">
+          <h3>Other</h3>
+          <p>Activities that do not belong to the categories above, including side hobbies and community events.</p>
+        </article>
+      </div>
+    </section>
 
   </main>
 
