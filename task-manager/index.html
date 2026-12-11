@@ -70,8 +70,137 @@
         </article>
       </div>
     </section>
+<hr>
 
-    <!-- MODULE 2 WILL GO HERE: Task Creation Form + Search & Filter -->
+    <!-- C. TASK CREATION FORM -->
+    <section class="task-form-section" id="create-task" aria-labelledby="create-task-heading">
+      <h2 id="create-task-heading">Create a New Task</h2>
+
+      <form class="task-form" id="task-form" action="#" method="post">
+        <fieldset class="form-group-details">
+          <legend>Task Details</legend>
+
+          <p class="form-field">
+            <label for="task-title">Task Title:</label><br>
+            <input
+              type="text"
+              id="task-title"
+              name="task_title"
+              placeholder="e.g., Complete HTML Bootcamp Assignment"
+              required
+              minlength="3"
+              maxlength="100">
+          </p>
+
+          <p class="form-field">
+            <label for="task-description">Description:</label><br>
+            <textarea
+              id="task-description"
+              name="task_description"
+              rows="4"
+              cols="45"
+              placeholder="Write a brief summary of what needs to be done..."
+              required></textarea>
+          </p>
+
+          <p class="form-field">
+            <label for="task-due-date">Due Date:</label><br>
+            <input type="date" id="task-due-date" name="due_date" required>
+          </p>
+        </fieldset>
+
+        <fieldset class="form-group-settings">
+          <legend>Task Classification &amp; Reminder</legend>
+
+          <p class="form-field">
+            <label for="task-priority">Priority:</label><br>
+            <select id="task-priority" name="priority" required>
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </p>
+
+          <p class="form-field">
+            <label for="task-category">Category:</label><br>
+            <select id="task-category" name="category" required>
+              <option value="personal">Personal</option>
+              <option value="education" selected>Education</option>
+              <option value="work">Work</option>
+              <option value="health">Health</option>
+              <option value="other">Other</option>
+            </select>
+          </p>
+
+          <p class="form-field">
+            <label for="task-status">Status:</label><br>
+            <select id="task-status" name="status" required>
+              <option value="pending" selected>Pending</option>
+              <option value="in-progress">In Progress</option>
+              <option value="completed">Completed</option>
+            </select>
+          </p>
+
+          <p class="form-field">
+            <input type="checkbox" id="task-reminder" name="reminder" value="yes">
+            <label for="task-reminder">Enable task reminder</label>
+          </p>
+        </fieldset>
+
+        <p class="form-actions">
+          <button type="submit" id="submit-task-btn">Submit Task</button>
+          <button type="reset">Clear Form</button>
+        </p>
+      </form>
+    </section>
+
+    <hr>
+
+    <!-- F. TASK SEARCH AND FILTERING -->
+    <section class="filter-section" id="task-filter" aria-labelledby="filter-heading">
+      <h2 id="filter-heading">Search &amp; Filter Tasks</h2>
+
+      <form class="filter-form" id="filter-form" action="#" method="get">
+        <fieldset>
+          <legend>Filter Options</legend>
+
+          <p class="filter-field">
+            <label for="search-tasks">Search by Task Name:</label><br>
+            <input
+              type="search"
+              id="search-tasks"
+              name="q"
+              placeholder="Search tasks...">
+          </p>
+
+          <p class="filter-field">
+            <label for="filter-category">Filter by Category:</label><br>
+            <select id="filter-category" name="filter_category">
+              <option value="all">All Categories</option>
+              <option value="personal">Personal</option>
+              <option value="education">Education</option>
+              <option value="work">Work</option>
+              <option value="health">Health</option>
+              <option value="other">Other</option>
+            </select>
+          </p>
+
+          <p class="filter-field">
+            <label for="filter-status">Filter by Status:</label><br>
+            <select id="filter-status" name="filter_status">
+              <option value="all">All Statuses</option>
+              <option value="pending">Pending</option>
+              <option value="in-progress">In Progress</option>
+              <option value="completed">Completed</option>
+            </select>
+          </p>
+
+          <p class="filter-actions">
+            <button type="submit" id="apply-filter-btn">Search / Filter</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
 
     <!-- MODULE 3 WILL GO HERE: Task List Table + Categories -->
 
