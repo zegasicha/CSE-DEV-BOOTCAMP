@@ -703,5 +703,176 @@ button[type="reset"]:hover {
 
 
 /* ==========================================================================
-   MODULE 3 WILL GO HERE: Footer & Responsive Media Queries (768px, 1280px)
+   11. FOOTER (High Contrast + Flexbox)
    ========================================================================== */
+.app-footer {
+  background-color: var(--color-text);
+  color: var(--color-bg);
+  margin-top: var(--space-xl);
+  padding: var(--space-xl) var(--space-md);
+  border-top: 4px solid var(--color-primary);
+}
+
+.footer-info {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.footer-info h2 {
+  color: var(--color-surface);
+  font-size: 1.15rem;
+}
+
+.footer-info p {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+.footer-info strong {
+  color: var(--color-surface);
+}
+
+.footer-info a {
+  color: #93c5fd;
+  font-weight: 500;
+}
+
+.footer-info a:hover,
+.footer-info a:focus-visible {
+  color: var(--color-surface);
+}
+
+/* Prevent grid items from overflowing on narrow screens */
+.app-main > * {
+  min-width: 0;
+}
+
+/* ==========================================================================
+   12. TABLET LAYOUT (min-width: 768px)
+   ========================================================================== */
+@media (min-width: 768px) {
+  /* Single-row Flexbox header */
+  .app-header {
+    flex-wrap: nowrap;
+    padding: var(--space-md) var(--space-lg);
+  }
+
+  .main-nav {
+    width: auto;
+    order: 0;
+    border-top: none;
+    padding-top: 0;
+    margin-left: auto;
+    margin-right: var(--space-md);
+  }
+
+  .nav-list {
+    justify-content: flex-end;
+    gap: var(--space-sm);
+  }
+
+  /* 2-column dashboard stats */
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Side-by-side form fields on tablet+ */
+  .task-form .form-group-settings {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Horizontal search & filter bar */
+  .filter-form fieldset {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-end;
+  }
+
+  .filter-form legend {
+    width: 100%;
+  }
+
+  .filter-field {
+    flex: 1 1 180px;
+  }
+
+  .filter-actions {
+    flex: 0 0 auto;
+  }
+
+  .filter-actions button {
+    width: auto;
+  }
+
+  /* 2-column task cards */
+  .task-table tbody {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Row-based footer */
+  .footer-info {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+  }
+
+  .footer-info h2 {
+    flex: 1 1 100%;
+  }
+}
+
+/* ==========================================================================
+   13. DESKTOP LAYOUT (min-width: 1280px — Named Grid Areas Bonus)
+   ========================================================================== */
+@media (min-width: 1280px) {
+  .app-main {
+    padding: var(--space-xl) var(--space-lg);
+    grid-template-columns: 380px 1fr;
+    grid-template-areas:
+      "dashboard dashboard"
+      "form filter"
+      "form tasks"
+      "categories categories";
+    align-items: start;
+  }
+
+  .dashboard-section {
+    grid-area: dashboard;
+  }
+
+  .task-form-section {
+    grid-area: form;
+  }
+
+  .filter-section {
+    grid-area: filter;
+  }
+
+  .task-list-section {
+    grid-area: tasks;
+  }
+
+  .categories-section {
+    grid-area: categories;
+  }
+
+  /* All 4 dashboard stats in a single row */
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Keep the sidebar form clean in its 380px column */
+  .task-form .form-group-settings {
+    grid-template-columns: 1fr;
+  }
+
+  /* 5 categories neatly in a row */
+  .categories-list {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
