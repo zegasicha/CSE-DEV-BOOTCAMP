@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="TaskFlow — Personal Task Manager built with semantic HTML5 for the CSEC ASTU Bootcamp.">
   <title>TaskFlow | Personal Task Manager</title>
-  <!-- Stage 2: Link external CSS stylesheet here -->
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
@@ -223,10 +223,13 @@
             <th scope="col">Actions</th>
           </tr>
         </thead>
-        <tbody id="task-table-body">
+
+
+
+<tbody id="task-table-body">
           <!-- Task 1: Completed -->
-          <tr class="task-row" data-task-id="1" data-category="education" data-status="completed">
-            <td>
+          <tr class="task-row is-completed" data-task-id="1" data-category="education" data-status="completed">
+            <td data-label="Done">
               <input
                 type="checkbox"
                 id="task-check-1"
@@ -234,21 +237,21 @@
                 checked
                 aria-label="Mark 'Submit HTML Task Manager Structure' as completed">
             </td>
-            <th scope="row">Submit HTML Task Manager Structure</th>
-            <td>Build the semantic HTML5 layout and push incremental commits to GitHub.</td>
-            <td><time datetime="2026-12-11">2026-12-11</time></td>
-            <td class="priority-high">High</td>
-            <td>Education</td>
-            <td class="status-completed">Completed</td>
+            <th scope="row" class="task-title-cell">Submit HTML Task Manager Structure</th>
+            <td class="task-desc-cell">Build the semantic HTML5 layout and push incremental commits to GitHub.</td>
+            <td data-label="Due"><time datetime="2026-12-11">2026-12-11</time></td>
+            <td data-label="Priority"><span class="badge badge-priority-high">High</span></td>
+            <td data-label="Category"><span class="badge badge-category">Education</span></td>
+            <td data-label="Status"><span class="badge badge-status-completed">Completed</span></td>
             <td class="task-actions">
-              <button type="button" class="edit-btn" data-task-id="1">Edit</button>
-              <button type="button" class="delete-btn" data-task-id="1">Delete</button>
+              <button type="button" class="btn btn-edit edit-btn" data-task-id="1">Edit</button>
+              <button type="button" class="btn btn-delete delete-btn" data-task-id="1">Delete</button>
             </td>
           </tr>
 
           <!-- Task 2: Completed -->
-          <tr class="task-row" data-task-id="2" data-category="health" data-status="completed">
-            <td>
+          <tr class="task-row is-completed" data-task-id="2" data-category="health" data-status="completed">
+            <td data-label="Done">
               <input
                 type="checkbox"
                 id="task-check-2"
@@ -256,81 +259,84 @@
                 checked
                 aria-label="Mark 'Morning 5km Campus Run' as completed">
             </td>
-            <th scope="row">Morning 5km Campus Run</th>
-            <td>Complete morning cardio workout and stretching routine around ASTU.</td>
-            <td><time datetime="2026-12-10">2026-12-10</time></td>
-            <td class="priority-medium">Medium</td>
-            <td>Health</td>
-            <td class="status-completed">Completed</td>
+            <th scope="row" class="task-title-cell">Morning 5km Campus Run</th>
+            <td class="task-desc-cell">Complete morning cardio workout and stretching routine around ASTU.</td>
+            <td data-label="Due"><time datetime="2026-12-10">2026-12-10</time></td>
+            <td data-label="Priority"><span class="badge badge-priority-medium">Medium</span></td>
+            <td data-label="Category"><span class="badge badge-category">Health</span></td>
+            <td data-label="Status"><span class="badge badge-status-completed">Completed</span></td>
             <td class="task-actions">
-              <button type="button" class="edit-btn" data-task-id="2">Edit</button>
-              <button type="button" class="delete-btn" data-task-id="2">Delete</button>
+              <button type="button" class="btn btn-edit edit-btn" data-task-id="2">Edit</button>
+              <button type="button" class="btn btn-delete delete-btn" data-task-id="2">Delete</button>
             </td>
           </tr>
 
           <!-- Task 3: In Progress -->
           <tr class="task-row" data-task-id="3" data-category="education" data-status="in-progress">
-            <td>
+            <td data-label="Done">
               <input
                 type="checkbox"
                 id="task-check-3"
                 name="task_completed_3"
                 aria-label="Mark 'Prepare CSS Flexbox and Grid Notes' as completed">
             </td>
-            <th scope="row">Prepare CSS Flexbox &amp; Grid Notes</th>
-            <td>Review layout patterns ahead of Stage 2 CSS styling for TaskFlow.</td>
-            <td><time datetime="2026-12-14">2026-12-14</time></td>
-            <td class="priority-high">High</td>
-            <td>Education</td>
-            <td class="status-in-progress">In Progress</td>
+            <th scope="row" class="task-title-cell">Prepare CSS Flexbox &amp; Grid Notes</th>
+            <td class="task-desc-cell">Review layout patterns ahead of Stage 2 CSS styling for TaskFlow.</td>
+            <td data-label="Due"><time datetime="2026-12-14">2026-12-14</time></td>
+            <td data-label="Priority"><span class="badge badge-priority-high">High</span></td>
+            <td data-label="Category"><span class="badge badge-category">Education</span></td>
+            <td data-label="Status"><span class="badge badge-status-in-progress">In Progress</span></td>
             <td class="task-actions">
-              <button type="button" class="edit-btn" data-task-id="3">Edit</button>
-              <button type="button" class="delete-btn" data-task-id="3">Delete</button>
+              <button type="button" class="btn btn-edit edit-btn" data-task-id="3">Edit</button>
+              <button type="button" class="btn btn-delete delete-btn" data-task-id="3">Delete</button>
             </td>
           </tr>
 
           <!-- Task 4: Pending -->
           <tr class="task-row" data-task-id="4" data-category="work" data-status="pending">
-            <td>
+            <td data-label="Done">
               <input
                 type="checkbox"
                 id="task-check-4"
                 name="task_completed_4"
                 aria-label="Mark 'Update GitHub Portfolio README' as completed">
             </td>
-            <th scope="row">Update GitHub Portfolio README</th>
-            <td>Document recent full-stack and bootcamp projects on the ZEgasicha profile.</td>
-            <td><time datetime="2026-12-16">2026-12-16</time></td>
-            <td class="priority-medium">Medium</td>
-            <td>Work</td>
-            <td class="status-pending">Pending</td>
+            <th scope="row" class="task-title-cell">Update GitHub Portfolio README</th>
+            <td class="task-desc-cell">Document recent full-stack and bootcamp projects on the ZEgasicha profile.</td>
+            <td data-label="Due"><time datetime="2026-12-16">2026-12-16</time></td>
+            <td data-label="Priority"><span class="badge badge-priority-medium">Medium</span></td>
+            <td data-label="Category"><span class="badge badge-category">Work</span></td>
+            <td data-label="Status"><span class="badge badge-status-pending">Pending</span></td>
             <td class="task-actions">
-              <button type="button" class="edit-btn" data-task-id="4">Edit</button>
-              <button type="button" class="delete-btn" data-task-id="4">Delete</button>
+              <button type="button" class="btn btn-edit edit-btn" data-task-id="4">Edit</button>
+              <button type="button" class="btn btn-delete delete-btn" data-task-id="4">Delete</button>
             </td>
           </tr>
 
           <!-- Task 5: Overdue -->
-          <tr class="task-row" data-task-id="5" data-category="personal" data-status="pending">
-            <td>
+          <tr class="task-row is-overdue" data-task-id="5" data-category="personal" data-status="pending">
+            <td data-label="Done">
               <input
                 type="checkbox"
                 id="task-check-5"
                 name="task_completed_5"
                 aria-label="Mark 'Organize Study Desk and Backup Files' as completed">
             </td>
-            <th scope="row">Organize Study Desk &amp; Backup Files</th>
-            <td>Sort lecture PDFs into project folders and back up coursework locally.</td>
-            <td><time datetime="2026-12-08">2026-12-08</time></td>
-            <td class="priority-low">Low</td>
-            <td>Personal</td>
-            <td class="status-pending">Pending</td>
+            <th scope="row" class="task-title-cell">Organize Study Desk &amp; Backup Files</th>
+            <td class="task-desc-cell">Sort lecture PDFs into project folders and back up coursework locally.</td>
+            <td data-label="Due"><time datetime="2026-12-08">2026-12-08 (Overdue)</time></td>
+            <td data-label="Priority"><span class="badge badge-priority-low">Low</span></td>
+            <td data-label="Category"><span class="badge badge-category">Personal</span></td>
+            <td data-label="Status"><span class="badge badge-status-pending">Pending</span></td>
             <td class="task-actions">
-              <button type="button" class="edit-btn" data-task-id="5">Edit</button>
-              <button type="button" class="delete-btn" data-task-id="5">Delete</button>
+              <button type="button" class="btn btn-edit edit-btn" data-task-id="5">Edit</button>
+              <button type="button" class="btn btn-delete delete-btn" data-task-id="5">Delete</button>
             </td>
           </tr>
         </tbody>
+
+
+
       </table>
     </section>
 
