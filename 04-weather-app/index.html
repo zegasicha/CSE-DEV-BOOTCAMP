@@ -7,34 +7,62 @@
   <link rel="stylesheet" href="style.css" />
   <script src="app.js" defer></script>
 </head>
-<body>
+<body class="theme-default">
+  <!-- Dynamic atmospheric layers -->
+  <div class="bg-orb" aria-hidden="true"></div>
+  <div class="bg-horizon" aria-hidden="true"></div>
+
   <main class="app-card">
-    <header>
-      <h1>Weather Finder</h1>
-      <p class="subtitle">Check live temperature and wind speed for any city.</p>
+    <header class="app-header">
+      <div>
+        <h1>Weather Finder</h1>
+        <p class="subtitle">Live global conditions powered by Open-Meteo</p>
+      </div>
+      <span id="time-pill" class="time-pill hidden">Day</span>
     </header>
 
     <form id="search-form" class="search-form">
       <input
         type="text"
         id="city-input"
-        placeholder="Enter a city (e.g., Adama, Addis Ababa)"
+        placeholder="Search any city (e.g., Adama, Tokyo)..."
         autocomplete="off"
         required
       />
       <button type="submit" id="search-btn">Search</button>
     </form>
 
+    <div id="quick-cities" class="quick-cities">
+      <button type="button" class="chip" data-city="Adama">Adama</button>
+      <button type="button" class="chip" data-city="Addis Ababa">Addis Ababa</button>
+      <button type="button" class="chip" data-city="London">London</button>
+      <button type="button" class="chip" data-city="Tokyo">Tokyo</button>
+      <button type="button" class="chip" data-city="New York">New York</button>
+    </div>
+
     <p id="status-msg" class="status hidden" aria-live="polite"></p>
 
     <section id="weather-result" class="weather-result hidden">
-      <h2 id="location-name"></h2>
-      <p id="coordinates" class="meta"></p>
+      <div class="hero-row">
+        <div>
+          <h2 id="location-name"></h2>
+          <p id="coordinates" class="meta"></p>
+          <span id="condition-badge" class="condition-badge">Clear Sky</span>
+        </div>
+        <div class="hero-temp">
+          <span id="weather-icon" class="weather-icon" aria-hidden="true">☀️</span>
+          <span id="temperature" class="temp-value">--</span>
+        </div>
+      </div>
 
       <div class="metrics">
         <div class="metric-box">
-          <span class="label">Temperature</span>
-          <span id="temperature" class="value">--</span>
+          <span class="label">Feels Like</span>
+          <span id="feels-like" class="value">--</span>
+        </div>
+        <div class="metric-box">
+          <span class="label">Humidity</span>
+          <span id="humidity" class="value">--</span>
         </div>
         <div class="metric-box">
           <span class="label">Wind Speed</span>
